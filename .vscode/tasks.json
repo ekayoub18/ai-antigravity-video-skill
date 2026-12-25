@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "AI Video Skill: Run full self-test",
+      "type": "shell",
+      "command": "bash scripts/selftest.sh",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "AI Video Skill: Run lightweight self-test (no voice)",
+      "type": "shell",
+      "command": "bash scripts/selftest.sh --no-voice",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
